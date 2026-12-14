@@ -39,7 +39,7 @@ login({ appState }, (err, api) => {
   const botID = api.getCurrentUserID();
   console.log("Bot da dang nhap");
 
-  const say = (body, tid, mid) => api.sendMessage(body, tid, () => {}, mid);
+  const say = (body, tid, mid) => api.sendMessage(body, String(tid), () => {}, mid);
 
   const getAdmins = (tid, cb) => {
     const c = adminCache[tid];
