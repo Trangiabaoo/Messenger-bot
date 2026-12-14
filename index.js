@@ -1,4 +1,5 @@
-const login = require("ws3-fca");
+const fca = require("ws3-fca");
+const login = typeof fca === "function" ? fca : (fca.login || fca.default);
 const express = require("express");
 
 const app = express();
